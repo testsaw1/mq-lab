@@ -1,7 +1,7 @@
 queue_rules:
   - name: default
+    autoqueue: true
     queue_conditions:
-      - "#approved-reviews-by>=1"
       - check-success=ci
     merge_conditions:
       - check-success=ci
