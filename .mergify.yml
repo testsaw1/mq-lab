@@ -1,8 +1,1 @@
-queue_rules:
-  - name: default
-    queue_conditions:
-      - "#approved-reviews-by>=1"
-      - check-success=ci
-    merge_conditions:
-      - check-success=ci
-    merge_method: merge
+extends: secret-cfg
